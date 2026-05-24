@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIØ APOCALYPSE</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Fundo */
+
+#particles{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-2;
+    background:
+    radial-gradient(circle at center,#111 0%,#050505 70%);
+}
+
+.particle{
+    position:absolute;
+    width:2px;
+    height:2px;
+    background:white;
+    opacity:0.4;
+    animation:float linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-100vh);
+    }
+}
+
+
+/* Barra */
+
+.security{
+    width:100%;
+    background:#111;
+    border-bottom:1px solid #333;
+    color:#ddd;
+    text-align:center;
+    padding:14px;
+    letter-spacing:3px;
+    font-weight:bold;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+/* Header */
+
+header{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:80px 20px;
+    border-bottom:1px solid #1b1b1b;
+}
+
+/* Sections */
+
+section{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    background:#0d0d0d;
+    border:1px solid #1d1d1d;
+    padding:30px;
+    border-radius:10px;
+}
+
+section h2{
+    margin-bottom:25px;
+    color:#f1f1f1;
+    border-left:3px solid #555;
+    padding-left:10px;
+}
+
+/* Cards */
+
+.card{
+    background:#121212;
+    border:1px solid #222;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+    border-color:#555;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#fff;
+}
+
+.card p{
+    color:#c9c9c9;
+    line-height:1.7;
+}
+
+/* Grid */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#666;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<div class="security">
+    CÓDIGO DE SEGURANÇA 20XY-WVX1-45
+</div>
+
+<header>
+    <h1>BIØ APOCALYPSE</h1>
+    <p>Sistema de sobrevivência e registros biológicos</p>
+</header>
+
+<section>
+
+    <h2>EMOÇÕES</h2>
+
+    <div class="card">
+        <h3>FELIZ</h3>
+        <p>
+            Aumenta velocidade, chance crítica e esquiva.
+            Em troca, a defesa é reduzida.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>TRISTE</h3>
+        <p>
+            Aumenta defesa e resistência emocional.
+            Diminui velocidade e reação.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>RAIVA</h3>
+        <p>
+            Amplifica dano físico e agressividade.
+            Reduz precisão dos ataques.
+        </p>
+    </div>
+
+</section>
+
+<section>
+
+    <h2>SISTEMA DE BATALHA</h2>
+
+    <div class="card">
+        <h3>Combate em Turnos</h3>
+        <p>
+            Cada unidade possui uma velocidade diferente,
+            definindo a ordem de ataque.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Classes de Ameaça</h3>
+        <p>
+            Infectados são classificados em:
+            C, B, A e S.
+        </p>
+    </div>
+
+</section>
+
+<section>
+
+    <h2>ITENS E INVENTÁRIO</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Comidas</h3>
+            <p>
+                Barras energéticas, carne enlatada,
+                pacotes secos e frutas preservadas.
+                Recuperam energia lentamente.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Bebidas</h3>
+            <p>
+                Água filtrada, isotônicos e estimulantes.
+                Removem fadiga e ajudam na recuperação.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Itens de Combate</h3>
+            <p>
+                Facas, bastões, armas improvisadas,
+                munição e bombas artesanais.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Kit Médico</h3>
+            <p>
+                Utilizado para tratar ferimentos
+                e impedir perda contínua de vida.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Soro Experimental</h3>
+            <p>
+                Retarda o avanço da infecção
+                por um curto período.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>INFECTADOS</h2>
+
+    <div class="card">
+        <h3>Classe C</h3>
+        <p>
+            Infectados comuns com baixa inteligência.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Classe B</h3>
+        <p>
+            Mais rápidos e agressivos.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Classe A</h3>
+        <p>
+            Mutações avançadas e alta resistência.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Classe S</h3>
+        <p>
+            Ameaças extremamente raras
+            e altamente destrutivas.
+        </p>
+    </div>
+
+</section>
+
+<section>
+
+    <h2>DESMAIOS</h2>
+
+    <div class="card">
+        <h3>Como acontece</h3>
+        <p>
+            Um personagem pode desmaiar após
+            perder toda a vida, sofrer sangramento extremo,
+            fadiga severa ou trauma emocional intenso.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Estado Crítico</h3>
+        <p>
+            Durante o desmaio, o personagem
+            permanece vulnerável e pode morrer
+            caso não receba ajuda rapidamente.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Como reviver</h3>
+        <p>
+            Kits médicos, habilidades especiais
+            e suporte de aliados podem reviver
+            unidades desmaiadas.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Cuidados</h3>
+        <p>
+            Após reviver, o personagem retorna
+            enfraquecido e pode sofrer penalidades
+            temporárias em combate.
+        </p>
+    </div>
+
+</section>
+
+<section>
+
+    <h2>DOCUMENTOS E RELATÓRIOS</h2>
+
+    <div class="card">
+        <h3>Relatório #001</h3>
+        <p>
+            Os primeiros casos surgiram
+            próximos a laboratórios abandonados.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Relatório #017</h3>
+        <p>
+            Emoções humanas alteram o comportamento
+            de algumas entidades infectadas.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    BIØ APOCALYPSE — ARQUIVO CENTRAL
+</footer>
+</body>
+</html>
